@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="735" viewBox="0 0 800 735" role="img" aria-label="Mike Huebner, product engineer and designer. I build products: iOS, Android and web, and the teams and plans behind them. Work: Arrived, Vegas.com, Xpanse, Zeacon.">
+  <style>
+    .hl { font: 800 62px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.045em; text-anchor: middle; fill: url(#ink); filter: url(#glow);
+          opacity: 0; animation: cycle 13s cubic-bezier(.2,.8,.2,1) infinite both; }
+    .blob { animation: drift 16s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .caret { animation: blink 1.1s steps(1) infinite; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(16px); }
+      4%   { opacity: 1; transform: none; }
+      17%  { opacity: 1; transform: none; }
+      20%  { opacity: 0; transform: translateY(-16px); }
+      100% { opacity: 0; }
+    }
+    @keyframes drift { from { transform: translate(-18px, 6px) scale(.94); } to { transform: translate(18px, -6px) scale(1.06); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hl, .blob, .caret { animation: none; }
+      .first { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <clipPath id="card"><rect width="800" height="735" rx="22"/></clipPath>
+    <pattern id="px" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="5" height="5" fill="#fff"/></pattern>
+    <mask id="grid"><rect width="800" height="735" fill="url(#px)"/></mask>
+    <radialGradient id="b0"><stop offset="0" stop-color="#7cf7d4" stop-opacity=".95"/><stop offset=".5" stop-color="#7cf7d4" stop-opacity=".32"/><stop offset="1" stop-color="#7cf7d4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b1"><stop offset="0" stop-color="#ff7ab6" stop-opacity=".95"/><stop offset=".5" stop-color="#ff7ab6" stop-opacity=".32"/><stop offset="1" stop-color="#ff7ab6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2"><stop offset="0" stop-color="#5bb8ff" stop-opacity=".95"/><stop offset=".5" stop-color="#5bb8ff" stop-opacity=".32"/><stop offset="1" stop-color="#5bb8ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b3"><stop offset="0" stop-color="#8b7bff" stop-opacity=".95"/><stop offset=".5" stop-color="#8b7bff" stop-opacity=".32"/><stop offset="1" stop-color="#8b7bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="veil" cx="50%" cy="45%" r="75%"><stop offset=".3" stop-color="#05050a" stop-opacity=".1"/><stop offset="1" stop-color="#05050a" stop-opacity=".7"/></radialGradient>
+    <radialGradient id="palGlow" cx="45%" cy="85%" r="55%"><stop offset="0" stop-color="#5b4bd6" stop-opacity=".28"/><stop offset="1" stop-color="#5b4bd6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hlGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8b7bff" stop-opacity=".35"/><stop offset="1" stop-color="#8b7bff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#ffffff"/><stop offset="1" stop-color="#c9c4f0"/></linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#8b7bff" flood-opacity=".4"/></filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="800" height="735" fill="#05050a"/>
+    <rect width="800" height="735" fill="url(#px)" opacity=".035"/>
+    <g mask="url(#grid)" shape-rendering="crispEdges">
+      <circle class="blob" style="animation-delay:0s" cx="240" cy="70" r="180" fill="url(#b0)"/>
+      <circle class="blob" style="animation-delay:-6s" cx="600" cy="60" r="180" fill="url(#b1)"/>
+      <circle class="blob" style="animation-delay:-11s" cx="70" cy="615" r="190" fill="url(#b2)"/>
+      <circle class="blob" style="animation-delay:-3s" cx="690" cy="565" r="170" fill="url(#b3)"/>
+    </g>
+    <rect width="800" height="735" fill="url(#veil)"/>
+    <ellipse cx="400" cy="170" rx="260" ry="70" fill="url(#hlGlow)"/>
+    <text x="400" y="104" text-anchor="middle" fill="#ececf6" opacity=".85" style="font: 500 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; letter-spacing: .32em">MIKE HUEBNER • PRODUCT ENGINEER &amp; DESIGNER</text>
+    <text class="hl first" style="animation-delay:0.0s" x="400" y="184">I build products</text>
+    <text class="hl" style="animation-delay:2.6s" x="400" y="184">I build experiences</text>
+    <text class="hl" style="animation-delay:5.2s" x="400" y="184">I build startups</text>
+    <text class="hl" style="animation-delay:7.8s" x="400" y="184">I build apps</text>
+    <text class="hl" style="animation-delay:10.4s" x="400" y="184">I build teams</text>
+    <text x="400" y="230" text-anchor="middle" fill="#c9cbe8" style="font: 400 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">iOS, Android &amp; web, and the teams and plans behind them.</text>
+    
+  <g>
+    <rect x="120" y="286" width="560" height="393" rx="18" fill="#0a0a12" fill-opacity=".88"/>
+    <rect x="120" y="286" width="560" height="393" rx="18" fill="url(#palGlow)"/>
+    <rect x="120.5" y="286.5" width="559" height="392" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".13"/>
+    <text x="138" y="319" fill="#ff7ab6" style="font: 700 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">❯</text>
+    <rect class="caret" x="158" y="304" width="1.6" height="18" rx=".8" fill="#ff7ab6"/>
+    <text x="166" y="319" fill="#9fa1c8" style="font: 400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Search Mike…</text>
+    <rect x="634" y="303" width="30" height="20" rx="5" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".16"/>
+    <text x="649" y="317" text-anchor="middle" fill="#c9cbe8" style="font: 600 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">⌘K</text>
+    <rect x="120" y="340" width="560" height="1" fill="#fff" fill-opacity=".08"/>
+    <rect x="136" y="359" width="26" height="26" rx="7" fill="#4590ec"/><svg x="142" y="365" width="14" height="14" viewBox="0 0 21.6 20"><g fill="#fff"><path d="m11.17 15.132 2.453-2.474a.5.5 0 0 0 0-.704l-2.454-2.473a.5.5 0 0 0-.71 0l-2.453 2.473a.5.5 0 0 0 0 .704l2.453 2.474a.5.5 0 0 0 .71 0Z"/><path d="m12.558 7.364 2.454-2.473a.5.5 0 0 1 .71 0l2.453 2.473a.5.5 0 0 1 0 .705l-2.454 2.473a.5.5 0 0 1-.71 0L12.559 8.07a.5.5 0 0 1 0-.705Z"/><path d="m12.558 16.544 2.453-2.473a.5.5 0 0 1 .71 0l5.017 5.078a.5.5 0 0 1-.355.851h-4.887a.5.5 0 0 1-.355-.148l-2.583-2.604a.5.5 0 0 1 0-.704Z"/><path d="m17.11 11.954 2.45-2.47a.5.5 0 0 1 .713.005l1.215 1.255a.5.5 0 0 1 .14.348V16a.5.5 0 0 1-.854.352l-3.664-3.694a.5.5 0 0 1 0-.704Z"/><path d="M13.62 3.482.855 16.352A.5.5 0 0 1 0 16v-4.896a.5.5 0 0 1 .145-.352L10.463.355a.5.5 0 0 1 .706-.004l2.447 2.424a.5.5 0 0 1 .004.707Z"/><path d="m.895 19.121 5.013-5.052a.5.5 0 0 1 .71 0l5.031 5.052a.5.5 0 0 1-.354.853H1.25a.5.5 0 0 1-.355-.853Z"/></g></svg>
+    <text x="174" y="377" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Arrived</text>
+    <text x="664" y="376" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Latest work</text>
+    <rect x="136" y="405" width="26" height="26" rx="7" fill="#f48721"/><svg x="142" y="411" width="14" height="14" viewBox="-2 -64 1182 1024"><g fill="#fff" transform="translate(0 896) scale(1 -1)"><path d="M931 960H667V772Q667 766 671.0 762.5Q675 759 680 759H793Q800 759 804.0 752.5Q808 746 804 740L600 387Q597 381 589.5 381.0Q582 381 578 387L375 740Q371 746 374.5 752.5Q378 759 386 759H500Q505 759 508.5 762.5Q512 766 512 772V960H13Q5 960 1.5 953.5Q-2 947 2 941L578 -58Q582 -64 589.5 -64.0Q597 -64 600 -58L1177 941Q1180 947 1176.5 953.5Q1173 960 1166 960H931Z"/></g></svg>
+    <text x="174" y="423" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Vegas.com</text>
+    <text x="664" y="422" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Work</text>
+    <rect x="136" y="451" width="26" height="26" rx="7" fill="#5166fe"/><svg x="142" y="457" width="14" height="14" viewBox="0 0 46.4 33"><g fill="#fff"><path d="M6.87732 3.32339H14.3421L21.8875 12.5981C22.1417 12.992 22.5819 13.2197 23.0469 13.2197H36.7737L46.1295 1.72324C46.6999 1.03394 46.2039 0 45.3049 0H30.4497L24.5597 7.23144C23.8529 8.09922 22.5137 8.09922 21.8069 7.23144L15.9293 0H1.07412C0.175118 0 -0.320882 1.03394 0.243318 1.72324L11.3661 15.3737C11.8931 16.02 11.8931 16.9493 11.3661 17.5955L0.243318 31.2768C-0.320882 31.9722 0.175118 33 1.07412 33H15.9293L21.8131 25.7624C22.5199 24.8946 23.8591 24.8946 24.5659 25.7624L30.4559 32.9938H45.3173C46.2163 33 46.7123 31.9661 46.1481 31.2768L36.7861 19.7742H23.2453C22.7307 19.7742 22.2285 19.9896 21.9061 20.3896C21.9061 20.3896 21.9061 20.3896 21.8999 20.3957L14.3545 29.6705H6.88352C6.46812 29.6705 6.23872 29.1904 6.49912 28.8704L14.4103 19.1526C15.6751 17.6016 15.6751 15.3799 14.4103 13.829L6.49292 4.12346C6.23252 3.80343 6.46192 3.32339 6.87732 3.32339ZM27.3373 9.09623L32.0369 3.32339H39.5079C39.9233 3.32339 40.1527 3.80343 39.8923 4.12346L35.1927 9.89631H27.7217C27.3063 9.89631 27.0769 9.41626 27.3373 9.09623ZM27.7217 23.0975H35.1927L39.8923 28.8704C40.1527 29.1904 39.9233 29.6705 39.5079 29.6705H32.0369L27.3373 23.8976C27.0769 23.5776 27.3063 23.0975 27.7217 23.0975Z"/></g></svg>
+    <text x="174" y="469" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Xpanse</text>
+    <text x="664" y="468" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Work</text>
+    <rect x="136" y="497" width="26" height="26" rx="7" fill="#ea000a"/><svg x="142" y="503" width="14" height="14" viewBox="44 100 276 272"><g fill="#fff"><path d="M155.603 229.347a63.61 63.61 0 0 0 58.759-39.262 63.6 63.6 0 0 0-13.787-69.31 63.595 63.595 0 0 0-69.31-13.787 63.595 63.595 0 0 0-39.262 58.759 63.7 63.7 0 0 0 18.655 44.945 63.7 63.7 0 0 0 44.945 18.655Z M315.934 112.933a16.45 16.45 0 0 0-12.283-5.386h-7.771a19.54 19.54 0 0 0-18.881 16.894l-10.564 90.739a13.73 13.73 0 0 1-8.466 10.147l-62.438 19.03h-97.05a22.74 22.74 0 0 0-12.787 4.461 22.74 22.74 0 0 0-7.982 10.942l-33.728 111.3 178.627-.07v-83.206l67.873-24.844a26.88 26.88 0 0 0 16.168-20.551l13.247-116.636a16.45 16.45 0 0 0-3.965-12.82Z"/></g></svg>
+    <text x="174" y="515" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Zeacon</text>
+    <text x="664" y="514" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Work</text>
+    <rect x="136" y="543" width="26" height="26" rx="7" fill="#b9a8ff"/><text x="149" y="561" text-anchor="middle" fill="#07070b" style="font: 700 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">M</text>
+    <text x="174" y="561" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">About</text>
+    <text x="664" y="560" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Me</text>
+    <rect x="136" y="589" width="26" height="26" rx="7" fill="#c9d1d9"/><text x="149" y="607" text-anchor="middle" fill="#07070b" style="font: 700 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">G</text>
+    <text x="174" y="607" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">GitHub</text>
+    <text x="664" y="606" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Code ↗</text>
+    <rect x="136" y="635" width="26" height="26" rx="7" fill="#ffd36b"/><text x="149" y="653" text-anchor="middle" fill="#07070b" style="font: 700 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">@</text>
+    <text x="174" y="653" fill="#ececf6" style="font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Say hi</text>
+    <text x="664" y="652" text-anchor="end" fill="#a3a5cc" style="font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">Contact</text>
+  </g>
+  </g>
+  <rect x=".5" y=".5" width="799" height="734" rx="21.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+</svg>
