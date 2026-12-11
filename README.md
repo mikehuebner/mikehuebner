@@ -11,12 +11,8 @@
   <a href="https://mikehuebner.com/contact"><kbd>Say hi</kbd></a>
 </p>
 
-### Hi, I'm Mike
+### Hey, I'm Mike 👋
 
-I'm a product engineer and lead, building across iOS, Android and the web. I started out at Seattle startups; lately it's been [Arrived](https://mikehuebner.com/work/arrived) and [Vegas.com](https://mikehuebner.com/work/vegas), with Xpanse and Zeacon along the way.
+I build apps for iOS, Android and the web, and usually end up helping with the team and the plan behind them too. Started out at Seattle startups. Previously [Arrived](https://mikehuebner.com/work/arrived) and [Vegas.com](https://mikehuebner.com/work/vegas).
 
-I care about the details most people never notice, like how an animation lands or what an empty state says.
-
-Here you'll find side projects, experiments and open source.
-
-<sub><code>❯ mikehuebner.com</code> · ⌘K to get around</sub>
+I love building fun and exciting interactions that make people go, "damn, that was neat"
