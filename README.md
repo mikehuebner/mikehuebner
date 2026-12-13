@@ -18,3 +18,5 @@ I build apps for iOS, Android and the web, and usually end up helping with the t
 I love building fun and exciting interactions that make people go, "damn, that was neat".
 
 Most of my work lives in private repos, so it's pretty quiet around here. What's public is mostly bug repros for React Native and Expo stuff I've run into, plus forks of tools I use.
+
+I also drum for [Mike's Emo Band](https://mikesemoband.com)
