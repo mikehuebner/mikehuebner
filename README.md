@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://mikehuebner.com/work/arrived"><kbd>Arrived</kbd></a>
   <a href="https://mikehuebner.com/work/vegas"><kbd>Vegas.com</kbd></a>
-  <a href="https://mikehuebner.com/work/xpanse"><kbd>Xpanse</kbd></a>
-  <a href="https://mikehuebner.com/work/zeacon"><kbd>Zeacon</kbd></a>
   <a href="https://mikehuebner.com/about"><kbd>About</kbd></a>
   <a href="https://mikehuebner.com/contact"><kbd>Say hi</kbd></a>
 </p>
